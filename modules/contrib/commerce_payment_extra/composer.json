@@ -1,0 +1,12 @@
+{
+    "name": "drupal/commerce_payment_extra",
+    "type": "drupal-module",
+    "description": "Provides expanded payment API",
+    "homepage": "http://drupal.org/project/commerce_payment_extra",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/commerce": "^2.19 || ^3",
+        "drupal/advancedqueue": "^1.0@beta"
+    },
+    "minimum-stability": "dev"
+}

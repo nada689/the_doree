@@ -1,0 +1,15 @@
+name: Commerce Payment Extra - Synchronize orders
+type: module
+description: Synchronizes Payment status on Order transition.
+package: Commerce
+core_version_requirement: ^9 || ^10 || ^11
+dependencies:
+  - commerce_payment_extra:commerce_payment_extra
+  - commerce:commerce_payment
+  - commerce:commerce_order
+  - advancedqueue:advancedqueue
+
+# Information added by Drupal.org packaging script on 2024-10-30
+version: '8.x-1.0-rc4'
+project: 'commerce_payment_extra'
+datestamp: 1730291025

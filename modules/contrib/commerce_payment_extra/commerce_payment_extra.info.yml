@@ -1,0 +1,12 @@
+name: Commerce Payment Extra
+type: module
+description: Provides expanded payment API.
+package: Commerce
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce:commerce_payment
+
+# Information added by Drupal.org packaging script on 2024-10-30
+version: '8.x-1.0-rc4'
+project: 'commerce_payment_extra'
+datestamp: 1730291025
